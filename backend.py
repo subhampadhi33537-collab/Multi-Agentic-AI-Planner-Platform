@@ -52,7 +52,7 @@ if not GROQ_API_KEY:
 # =========================
 
 llm = ChatGroq(
-    model="gpt/oss-120b",
+    model="openai/gpt-oss-120b",
     api_key=GROQ_API_KEY
 )
 
